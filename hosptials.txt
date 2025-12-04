@@ -1,0 +1,11 @@
+hospitalsnames~country~location
+mayo clinic~united states~rochester
+cleved clinic~united states~cleveland
+toronto genral~canda~toronto
+the johns hopkins~unitited states~baltmore
+karolinska universitess jukhust~swedon~stockholn
+masschusetts genral~unitied states~boston
+charite~germany~berlin
+sheba medical center~israel~ramat gan
+singapore general~singpore~singapore
+universitatsspital zurich~switzerland~zurich
